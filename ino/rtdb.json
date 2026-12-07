@@ -1,0 +1,19 @@
+{
+  "rooms": {
+    "living-room": { "temperature": 25.4, "humidity": 57, "occupied": true, "updatedAt": 1796634000000 },
+    "kitchen":     { "temperature": 27.1, "humidity": 63, "occupied": false, "updatedAt": 1796634000000 },
+    "bedroom-1":   { "temperature": 24.2, "humidity": 53, "occupied": false, "updatedAt": 1796634000000 },
+    "bedroom-2":   { "temperature": 24.8, "humidity": 55, "occupied": true, "updatedAt": 1796634000000 }
+  },
+  "motion": {
+    "outdoor": false,
+    "indoor": false,
+    "lastEvent": "Person entered",
+    "lastEventAt": 1796634000000
+  },
+  "security": {
+    "door": { "open": false },
+    "window": { "open": false },
+    "armed": false
+  }
+}

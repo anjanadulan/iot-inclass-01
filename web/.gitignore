@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+.taste-skill/
+shots/
+.env*
+!.env.example
